@@ -1,5 +1,7 @@
 # 평가 입력기
 
+> **사용 중지 (2027-01-01).** 첫 화면을 중지 안내로 바꿨습니다. 되살리려면 `git checkout 7b4818c -- index.html`로 이전 화면을 되돌리고, Firebase 결제 계정도 다시 열어야 합니다. 아래는 중지 전 설명입니다.
+
 전담교사용 평가 의견 입력 웹앱 — https://echoeun-glitch.github.io/evaluation-helper/
 
 - 영역별 주요 활동·평가 기준 입력 → 의견을 최상·상 10개씩, 중·하 5개씩 (index.html의 `COUNT`, functions/lib.js의 `COUNTS`)
